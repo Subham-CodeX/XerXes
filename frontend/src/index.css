@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-xerxes-background: #090e1a;
+  --color-xerxes-surface: #111827;
+  --color-xerxes-gold: #d4af37;
+  --color-xerxes-indigo: #6366f1;
+  --color-xerxes-success: #10b981;
+  --color-xerxes-danger: #ef4444;
+  --color-xerxes-text: #f8fafc;
+  --color-xerxes-muted: #94a3b8;
+}
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #f8fafc;
+  background: #090e1a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #d4af37;
+  color: #090e1a;
+}
